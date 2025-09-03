@@ -1,2 +1,2 @@
 # RELACIONAMIENTO
-Espacio producto delas exportaciones Hgo
+Espacio producto de las exportaciones Hgo
